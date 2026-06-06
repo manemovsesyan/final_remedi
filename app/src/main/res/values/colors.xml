@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="deep_plum">#20002C</color>
+    <color name="plum_mid">#3D0A55</color>
+    <color name="health_lavender">#E8DDF6</color>
+    <color name="health_mint">#8EF6D3</color>
+    <color name="health_surface">#FFF9FF</color>
+    <color name="health_text_primary">#201124</color>
+    <color name="health_text_secondary">#66556B</color>
+    <color name="health_outline">#D8C7DE</color>
+    <color name="remedi_purple_dark">#4A0072</color>
+    <color name="remedi_purple_mid">#7B1FA2</color>
+    <color name="remedi_purple_magenta">#9C27B0</color>
+    <color name="remedi_accent_bright">#CE93D8</color>
+    <color name="remedi_teal_dark">#FFFFFF</color>
+</resources>

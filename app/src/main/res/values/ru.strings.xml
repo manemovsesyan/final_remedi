@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ReMedi</string>
+    <string name="remedi_check_title">Напоминания ReMedi Check</string>
+    <string name="remedi_check_subtitle">Установите отдельные напоминания для уровня сахара в крови и давления</string>
+    <string name="sugar_reminder_label">Напоминание о сахаре в крови</string>
+    <string name="pressure_reminder_label">Напоминание о кровяном давлении</string>
+    <string name="choose_time_hint">Выберите время</string>
+    <string name="set_sugar_btn">Установить напоминание о сахаре</string>
+    <string name="set_pressure_btn">Установить напоминание о давлении</string>
+    <string name="saved_reminders_title">Сохраненные напоминания о здоровье</string>
+    <string name="sugar_pressure_history">История сахара и давления</string>
+    <string name="history_subtitle">Сохраняйте значения здесь, чтобы ваш врач мог просмотреть историю пациента.</string>
+    <string name="sugar_value_hint">Значение сахара в крови (пример: 110)</string>
+    <string name="systolic_hint">Систолическое</string>
+    <string name="diastolic_hint">Диаастолическое</string>
+    <string name="measurement_note_hint">Примечание (необязательно: до еды, после лекарств...)</string>
+    <string name="save_measurement_btn">Сохранить измерение</string>
+    <string name="history_help">Удерживайте элемент истории, чтобы удалить его.</string>
+    <string name="action_logout">Выйти</string>
+
+    <string name="warning_title">Медицинское уведомление</string>
+    <string name="warning_close_btn">Закрыть</string>
+    <string name="warning_call_btn">Позвонить врачу / 103</string>
+    <string name="sugar_critical_low">⚠️ Низкий сахар в крови (&lt; 4 ммоль/л):\nСрочно примите быстрые углеводы (сладкую воду, сок или конфету) и повторите замер через 15 минут. При ухудшении обратитесь за помощью.</string>
+    <string name="sugar_high_diet_exercise">ℹ️ Повышенный сахар (8 - 10 ммоль/л):\nСледите за диетой, ограничьте углеводы и уделите время легкой физической активности.</string>
+    <string name="sugar_high_appointment">⚠️ Высокий сахар (10 - 12 ммоль/л):\nПоказатель высокий. Запишитесь на прием к врачу, строго следите за диетой и выполняйте физические упражнения.</string>
+    <string name="sugar_critical_high">🚨 КРИТИЧЕСКИ ВЫСОКИЙ САХАР (&gt; 12 ммоль/л):\nВаш уровень сахара опасно высок. Немедленно свяжитесь с врачом или вызовите скорую помощь.</string>
+    <string name="pressure_critical_high">🚨 КРИТИЧЕСКИ ВЫСОКОЕ ДАВЛЕНИЕ:\nДавление находится в опасном диапазоне. Немедленно прилягте и срочно свяжитесь с врачом или скорой помощью.</string>
+    <string name="pressure_critical_low">⚠️ КРИТИЧЕСКИ НИЗКОЕ ДАВЛЕНИЕ:\nДавление слишком низкое. Прилягте, приподнимите ноги, выпейте воды и свяжитесь с врачом.</string>
+</resources>

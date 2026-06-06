@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ReMedi</string>
+    <string name="remedi_check_title">ReMedi Check Reminders</string>
+    <string name="remedi_check_subtitle">Set separate reminders for blood sugar and blood pressure</string>
+    <string name="sugar_reminder_label">Blood Sugar Reminder</string>
+    <string name="pressure_reminder_label">Blood Pressure Reminder</string>
+    <string name="choose_time_hint">Choose time</string>
+    <string name="set_sugar_btn">Set Sugar Reminder</string>
+    <string name="set_pressure_btn">Set Pressure Reminder</string>
+    <string name="saved_reminders_title">Saved Health Reminders</string>
+    <string name="sugar_pressure_history">Sugar &amp; Pressure History</string>
+    <string name="history_subtitle">Save values here so your doctor can review the patient history.</string>
+    <string name="sugar_value_hint">Blood sugar value (example: 110)</string>
+    <string name="systolic_hint">Systolic</string>
+    <string name="diastolic_hint">Diastolic</string>
+    <string name="measurement_note_hint">Optional note (before meal, after medicine...)</string>
+    <string name="save_measurement_btn">Save Measurement</string>
+    <string name="history_help">Long press a history item to delete it.</string>
+    <string name="action_logout">Log out</string>
+
+    <string name="warning_title">Health Alert / Guidance</string>
+    <string name="warning_close_btn">Close</string>
+    <string name="warning_call_btn">Call Doctor / Emergency</string>
+    <string name="sugar_critical_low">⚠️ Low Blood Sugar (&lt; 4 mmol/L):\nPlease consume fast-acting sugar immediately (e.g., sugar water, juice, or candy) and recheck in 15 minutes. If symptoms persist, seek medical help.</string>
+    <string name="sugar_high_diet_exercise">ℹ️ Elevated Blood Sugar (8 - 10 mmol/L):\nPlease monitor your diet, reduce carbohydrate intake, and consider light physical activity.</string>
+    <string name="sugar_high_appointment">⚠️ High Blood Sugar (10 - 12 mmol/L):\nYour sugar level is high. Please schedule an appointment with your doctor, closely monitor your diet, and engage in recommended physical activity.</string>
+    <string name="sugar_critical_high">🚨 CRITICAL HIGH BLOOD SUGAR (&gt; 12 mmol/L):\nYour blood sugar is dangerously high. Please contact your doctor immediately or seek emergency medical care.</string>
+    <string name="pressure_critical_high">🚨 CRITICAL HIGH BLOOD PRESSURE:\nYour blood pressure is in a critical range. Please rest immediately and call emergency services or your doctor.</string>
+    <string name="pressure_critical_low">⚠️ CRITICAL LOW BLOOD PRESSURE:\nYour blood pressure is dangerously low. Lie down, elevate your legs, drink water, and contact your doctor.</string>
+</resources>

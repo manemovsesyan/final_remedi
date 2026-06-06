@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "226854601014",
+    "project_id": "remedi-33234",
+    "storage_bucket": "remedi-33234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226854601014:android:befc6482003e9fb4b53397",
+        "android_client_info": {
+          "package_name": "com.example.remedi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPrh9yJ3bZ6HwRAu5LGbvaaQoxeUiYKFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

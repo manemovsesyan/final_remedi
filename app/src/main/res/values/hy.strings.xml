@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">ReMedi</string>
+    <string name="remedi_check_title">ReMedi Check Հիշեցումներ</string>
+    <string name="remedi_check_subtitle">Սահմանեք առանձին հիշեցումներ արյան շաքարի և ճնշման համար</string>
+    <string name="sugar_reminder_label">Արյան շաքարի հիշեցում</string>
+    <string name="pressure_reminder_label">Արյան ճնշման հիշեցում</string>
+    <string name="choose_time_hint">Ընտրել ժամը</string>
+    <string name="set_sugar_btn">Ավելացնել շաքարի հիշեցում</string>
+    <string name="set_pressure_btn">Ավելացնել ճնշման հիշեցում</string>
+    <string name="saved_reminders_title">Պահպանված առողջության հիշեցումներ</string>
+    <string name="sugar_pressure_history">Շաքարի և ճնշման պատմություն</string>
+    <string name="history_subtitle">Պահպանեք արժեքներն այստեղ, որպեսզի ձեր բժիշկը կարողանա վերանայել պացիենտի պատմությունը։</string>
+    <string name="sugar_value_hint">Արյան շաքարի արժեքը (օրինակ՝ 110)</string>
+    <string name="systolic_hint">Սիստոլիկ</string>
+    <string name="diastolic_hint">Դիաստոլիկ</string>
+    <string name="measurement_note_hint">Լրացուցիչ նշում (ուտելուց առաջ, դեղից հետո...)</string>
+    <string name="save_measurement_btn">Պահպանել չափումը</string>
+    <string name="history_help">Պահեք պատմության տողի վրա այն ջնջելու համար։</string>
+    <string name="action_logout">Դուրս գալ</string>
+
+    <string name="warning_title">Առողջական հուշում / Զգուշացում</string>
+    <string name="warning_close_btn">Փակել</string>
+    <string name="warning_call_btn">Զանգահարել Բժշկին / 103</string>
+    <string name="sugar_critical_low">⚠️ Ցածր արյան շաքար (&lt; 4 մմոլ/լ):\nԱնհապաղ ընդունեք արագ ներծծվող շաքար (օրինակ՝ շաքարաջուր, հյութ կամ կոնֆետ) և 15 րոպե անց նորից չափեք։ Վիճակի չբարելավման դեպքում դիմեք օգնության։</string>
+    <string name="sugar_high_diet_exercise">ℹ️ Բարձրացած արյան շաքար (8 - 10 մմոլ/լ):\nՀետևեք ձեր սննդակարգին, սահմանափակեք ածխաջրերը և զբաղվեք թեթև ֆիզիկական ակտիվությամբ։</string>
+    <string name="sugar_high_appointment">⚠️ Բարձր արյան շաքար (10 - 12 մմոլ/լ):\nՑուցանիշը բարձր է։ Հերթագրվեք բժշկի մոտ խորհրդատվության համար, խստորեն հետևեք սննդին և ֆիզիկական ակտիվությանը։</string>
+    <string name="sugar_critical_high">🚨 ԿՐԻՏԻԿԱԿԱՆ ԲԱՐՁՐ ՇԱՔԱՐ (&gt; 12 մմոլ/լ):\nՁեր արյան շաքարը վտանգավոր սահմանում է։ Անհապաղ զանգահարեք ձեր բժշկին կամ դիմեք շտապօգնություն։</string>
+    <string name="pressure_critical_high">🚨 ՎՏԱՆԳԱՎՈՐ ԲԱՐՁՐ ՃՆՇՈՒՄ:\nՁեր ճնշումը գտնվում է կրիտիկական սահմանում: Անհապաղ պառկեք, հանգստացեք և անմիջապես զանգահարեք շտապօգնություն կամ ձեր բժշկին։</string>
+    <string name="pressure_critical_low">⚠️ ՎՏԱՆԳԱՎՈՐ ՑԱԾՐ ՃՆՇՈՒՄ:\nՁեր ճնշումը չափազանց ցածր է։ Պառկեք, ոտքերը բարձր դիրքով դրեք, ջուր խմեք և կապնվեք բժշկի հետ։</string>
+</resources>
